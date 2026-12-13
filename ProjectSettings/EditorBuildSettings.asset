@@ -11,6 +11,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/DroneAutoLevel.unity
     guid: b273c59eb117b7a48a37e47c61253cfe
+  - enabled: 1
+    path: Assets/Scenes/DroneCourse.unity
+    guid: 7ba68b197e3845749a41db9d5c9146f9
+  - enabled: 1
+    path: Assets/Scenes/Kart.unity
+    guid: 95c2a0a768a30fa4b8c26c4b7bb8bed6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
